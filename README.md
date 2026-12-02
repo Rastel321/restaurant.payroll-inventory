@@ -1,1 +1,1 @@
-# restaurant.payroll-inventory
+# MB restaurant cashiering&inventory
